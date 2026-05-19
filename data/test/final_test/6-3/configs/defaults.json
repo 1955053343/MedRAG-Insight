@@ -1,0 +1,35 @@
+{
+  "question_file": "data/test/knowledge/question.csv",
+  "answer_file": "data/test/knowledge/answer.csv",
+  "knowledge_base_root": "data/knowledge_base",
+  "knowledge_bases": {
+    "baseline": "test2",
+    "question_only": "test2_qa_question_only",
+    "preview_target": "test2_qa_question_preview",
+    "preview_alias": "test2_qa_question"
+  },
+  "eval_sets": {
+    "debug_size": 50,
+    "formal_size": 500,
+    "reserved_large_size": 1000,
+    "seed": 42
+  },
+  "retrieval": {
+    "top_k": 5,
+    "candidate_k": 20,
+    "score_threshold": 0.0,
+    "dense_weight": 0.5,
+    "sparse_weight": 0.5,
+    "rerank_top_n": 5,
+    "reranker_model": "models/BAAI/bge-reranker-base",
+    "reranker_max_length": 512,
+    "reranker_device": "cpu"
+  },
+  "preview_strategy": {
+    "name": "top2_each80",
+    "max_answers": 2,
+    "answer_char_limit": 80,
+    "joiner": "；",
+    "doc_format": "问题：{question}\\n答案预览：{answer_preview}"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "eval_set": "data/test/final_test/6-4/outputs/reflection_eval_set_200.jsonl",
+  "debug_set": "data/test/final_test/6-4/outputs/reflection_eval_set_debug_20.jsonl",
+  "kb_name": "test2_qa_question_only",
+  "graph_database": "test2-qa-question-only-stage2",
+  "top_k": 5,
+  "candidate_k": 20,
+  "score_threshold": 0.0,
+  "graph_hops": 2,
+  "graph_context_max_chars": 1800,
+  "custom_merge_weights_enabled": false,
+  "hybrid_weights": {
+    "dense": 0.5,
+    "sparse": 0.5
+  },
+  "hybrid_graph_weights": {
+    "dense": 0.3,
+    "sparse": 0.3,
+    "graph": 0.4
+  },
+  "enable_rerank": false,
+  "disable_reflection": true,
+  "disable_mcp": true,
+  "disable_tools": true,
+  "disable_personalized": true,
+  "disable_web_search": true,
+  "groups": [
+    "hybrid_base",
+    "hybrid_graph"
+  ],
+  "seed": 42,
+  "field_mapping_notes": {
+    "hybrid_base": {
+      "retrieval_mode": "hybrid",
+      "enable_graph": false
+    },
+    "hybrid_graph": {
+      "retrieval_mode": "hybrid_graph",
+      "enable_graph": true
+    }
+  }
+}

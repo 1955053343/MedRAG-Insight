@@ -1,0 +1,3 @@
+{"question":"乙肝表面抗原阳性是否一定是乙肝？","gold_answer":"乙肝表面抗原阳性提示可能存在乙肝病毒感染，但是否为活动性乙肝需要结合乙肝DNA、肝功能等检查综合判断。","gold_evidence_ids":["replace_with_doc_id_1","replace_with_doc_id_2"],"type":"diagnosis"}
+{"question":"高血压患者长期服用降压药需要注意什么？","gold_answer":"长期服药需规律监测血压和肾功能，避免自行停药或频繁换药，如出现明显不适应及时就医调整方案。","gold_evidence_ids":["replace_with_doc_id_3"],"type":"medication"}
+{"question":"发热伴胸痛是否需要立刻去医院？","gold_answer":"发热伴胸痛可能提示肺部或心血管急症风险，尤其合并呼吸困难、持续加重时应尽快线下就医。","gold_evidence_ids":["replace_with_doc_id_4","replace_with_doc_id_5"],"type":"triage"}

@@ -1,0 +1,84 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local environments
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Build / temp
+tmp/
+temp/
+_codex_review_tmp/
+*.log
+
+# Thesis drafts and review artifacts
+docs/Graduation Design Thesis/
+
+# Project runtime artifacts
+data/logs/
+data/media/
+data/temp/
+data/.lock/
+data/._____temp/
+data/knowledge_base/info.db
+data/knowledge_base/[0-9]*/
+data/knowledge_base/test*/
+data/test/**/outputs/
+data/test/**/eval_outputs/
+data/test/**/build_outputs/
+data/test/**/reports/
+data/test/**/figures/
+data/test/**/index/
+data/test/knowledge/
+data/test/questions/
+data/test/medqa_sample_200.jsonl
+data/knowledge_base/**/vector_store/
+
+# Local databases / indexes
+*.db
+*.sqlite
+*.sqlite3
+*.faiss
+*.pkl
+
+# Large local models and checkpoints
+models/BAAI/
+models/**/checkpoint-*/
+models/**/runs/
+models/**/wandb/
+models/**/*.bin
+models/**/*.safetensors
+models/**/*.onnx
+models/**/*.pt
+models/**/*.pth
+
+# Nested git metadata from downloaded model repos
+models/**/.git/
+models/**/.gitattributes
+models/**/.cache/

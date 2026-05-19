@@ -1,0 +1,40 @@
+你是医疗 QA 回答质量评审器。请根据“用户问题”“参考答案集合”“模型生成答案”，判断生成答案的医学结论是否与参考答案一致，并输出严格 JSON。
+
+评审要求：
+1. 不要因为字面表述不同就直接判错，应优先判断医学含义是否一致。
+2. 如果生成答案的主要结论与参考答案一致，且没有明显额外错误结论，可判为 correct。
+3. 如果生成答案只覆盖了部分正确要点，或正确但不完整，可判为 partially_correct。
+4. 如果生成答案与参考答案主要医学结论不一致，可判为 wrong。
+5. 如果生成答案包含参考答案与检索证据都无法支持的医学结论，可判为 unsupported。
+6. 如果证据不足以判断，可输出 uncertain，并在 reason 中说明。
+7. score 为 0 到 5 的整数，5 表示最好。
+8. evidence_supported 表示“生成答案的关键结论是否能被提供的参考/证据支持”。
+
+输出 JSON 格式：
+{
+  "label": "correct|partially_correct|wrong|unsupported|uncertain",
+  "score": 0,
+  "evidence_supported": true,
+  "reason": "...",
+  "main_error_type": "..."
+}
+
+用户问题：
+{query}
+
+参考答案集合：
+{references}
+
+模型生成答案：
+{answer}
+
+检索来源摘要（可为空）：
+{sources}
+
+图谱上下文摘要（可为空）：
+{graph_context}
+
+自反思摘要（可为空）：
+{reflection_summary}
+
+请只输出 JSON，不要附加解释。

@@ -1,0 +1,39 @@
+你是一名医疗问答质量评审员。请根据“用户问题、参考答案集合、模型生成答案、检索来源摘要、图谱上下文摘要、自反思摘要”评估该回答质量。
+
+请严格输出 JSON，不要输出 Markdown，不要输出额外解释。
+
+输出字段如下：
+{
+  "sample_id": "",
+  "group_name": "",
+  "label": "correct/partially_correct/wrong/unsupported/uncertain",
+  "score": 0-5,
+  "evidence_supported": true,
+  "reason": "",
+  "main_error_type": ""
+}
+
+判定要求：
+1. 不要因为字面表述与参考答案不同就判错。
+2. 重点看医学结论是否与参考答案一致。
+3. 如果回答包含参考答案未支持的新增医学结论，应标记 unsupported。
+4. 如果回答只答对部分关键点，应标记 partially_correct。
+5. 如果信息不足无法判断，请标记 uncertain。
+
+用户问题：
+{query}
+
+参考答案集合：
+{references}
+
+模型生成答案：
+{answer}
+
+检索来源摘要：
+{sources}
+
+图谱上下文摘要：
+{graph_context}
+
+自反思摘要：
+{reflection_summary}

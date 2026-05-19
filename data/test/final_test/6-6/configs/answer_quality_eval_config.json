@@ -1,0 +1,42 @@
+{
+  "eval_set": "data/test/final_test/6-4/outputs/reflection_eval_set_200.jsonl",
+  "debug_set": "data/test/final_test/6-4/outputs/reflection_eval_set_debug_20.jsonl",
+  "output_root": "data/test/final_test/6-6",
+  "kb_name": "test2_qa_question_only",
+  "llm_model": "qwen2.5:7b-instruct",
+  "embedding_model": "quentinz/bge-large-zh-v1.5",
+  "prompt_name": "default",
+  "top_k": 5,
+  "candidate_k": 20,
+  "temperature": 0.2,
+  "max_tokens": 512,
+  "score_threshold": 0.0,
+  "reflection_score_threshold": 0.75,
+  "reflection_max_round": 2,
+  "answers_per_question": 3,
+  "enforce_evidence": false,
+  "return_evidence_mapping": false,
+  "return_retrieval_trace": true,
+  "return_reflection_trace": true,
+  "graph_context_in_prompt": true,
+  "groups": [
+    "basic_rag",
+    "rag_rerank",
+    "rag_graph",
+    "rag_reflection",
+    "full_rag"
+  ],
+  "enable_full_rag": false,
+  "llm_judge_sample_size": 50,
+  "llm_judge_model": "qwen2.5:7b-instruct",
+  "timeout_sec": 240,
+  "max_retry": 1,
+  "seed": 42,
+  "field_mapping_notes": {
+    "basic_rag": "retrieval_mode=\"hybrid\", enable_rerank=false, enable_graph=false, enable_reflection_rag=false",
+    "rag_rerank": "retrieval_mode=\"hybrid\", enable_rerank=true, enable_graph=false, enable_reflection_rag=false",
+    "rag_graph": "retrieval_mode=\"hybrid_graph\", enable_rerank=false, enable_graph=true, enable_reflection_rag=false",
+    "rag_reflection": "retrieval_mode=\"hybrid\", enable_rerank=false, enable_graph=false, enable_reflection_rag=true, max_reflection_rounds=2",
+    "full_rag": "retrieval_mode=\"hybrid_graph\", enable_rerank=true, enable_graph=true, enable_reflection_rag=true, max_reflection_rounds=2"
+  }
+}

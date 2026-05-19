@@ -1,0 +1,31 @@
+{
+  "eval_set": "data\\test\\final_test\\6-4\\outputs\\reflection_eval_set_200.jsonl",
+  "fallback_eval_set": "data\\test\\final_test\\6-4\\outputs\\reflection_eval_set_debug_20.jsonl",
+  "default_sample_count": 20,
+  "kb_name": "test2_qa_question_only",
+  "llm_model": "qwen2.5:7b-instruct",
+  "embedding_model": "quentinz/bge-large-zh-v1.5",
+  "top_k": 5,
+  "candidate_k": 20,
+  "score_threshold": 0.0,
+  "reflection_score_threshold": 0.75,
+  "temperature": 0.2,
+  "max_tokens": 512,
+  "graph_context_max_chars": 800,
+  "answers_per_question": 3,
+  "enforce_evidence": false,
+  "return_evidence_mapping": false,
+  "groups": [
+    "reflect_r3"
+  ],
+  "force_exact_rounds": true,
+  "forced_rounds": 3,
+  "per_round_answer_generation": true,
+  "llm_judge_sample_size": 20,
+  "seed": 42,
+  "field_mapping_notes": {
+    "reflect_r3": {
+      "forced_rounds": 3
+    }
+  }
+}

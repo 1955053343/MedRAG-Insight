@@ -1,0 +1,104 @@
+@import "katex/dist/katex.min.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  font-family:
+    "PingFang SC",
+    "Noto Sans SC",
+    "PingFang SC",
+    "Hiragino Sans GB",
+    "Microsoft YaHei",
+    "Segoe UI",
+    sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-text: #111827;
+  --color-text-muted: #6b7280;
+  --color-border: rgba(226, 232, 240, 0.92);
+  --color-border-strong: rgba(220, 228, 240, 0.98);
+  --color-surface: rgba(255, 255, 255, 0.8);
+  --color-surface-strong: rgba(255, 255, 255, 0.88);
+  --color-surface-soft: rgba(255, 255, 255, 0.72);
+  --color-surface-accent: rgba(239, 246, 255, 0.95);
+  --color-brand: #4f6bff;
+  --color-brand-soft: rgba(79, 107, 255, 0.12);
+  --color-brand-strong: rgba(79, 107, 255, 0.18);
+  --shadow-soft: 0 18px 48px rgba(148, 163, 184, 0.14);
+  --shadow-glow: 0 1px 0 rgba(255, 255, 255, 0.82) inset;
+}
+
+* {
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  width: 0;
+  height: 0;
+  display: none;
+}
+
+html,
+body,
+#app {
+  height: 100vh;
+}
+
+body {
+  margin: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  color: var(--color-text);
+  background:
+    radial-gradient(circle at top left, rgba(199, 226, 255, 0.58), transparent 26%),
+    radial-gradient(circle at top center, rgba(255, 255, 255, 0.82), transparent 24%),
+    radial-gradient(circle at top right, rgba(224, 239, 255, 0.74), transparent 28%),
+    linear-gradient(180deg, #f9fbff 0%, #f5f8fd 100%);
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+#app {
+  position: relative;
+}
+
+.surface-panel {
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-soft), var(--shadow-glow);
+  backdrop-filter: blur(26px);
+}
+
+.surface-panel-strong {
+  background: var(--color-surface-strong);
+  border: 1px solid var(--color-border-strong);
+  box-shadow: var(--shadow-soft), var(--shadow-glow);
+  backdrop-filter: blur(30px);
+}
+
+.surface-panel-soft {
+  background: var(--color-surface-soft);
+  border: 1px solid rgba(226, 232, 240, 0.82);
+}
+
+.text-muted {
+  color: var(--color-text-muted);
+}
